@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Character encoding -->
+    <meta charset="UTF-8" />
+
+    <!-- Ensures compatibility with Internet Explorer -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <!-- Enables responsive behavior on mobile devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Page title -->
+    <title>Responsive Testimonial Slider</title>
+
+    <!-- Swiper CSS (required for slider functionality) -->
+    <link rel="stylesheet" href="css/swiper-bundle.min.css" />
+
+    <!-- Custom CSS styling -->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Boxicons CDN for quote icon -->
+    <link
+      href="https://unpkg.com/boxicons@2.1.2/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- Main container section -->
+    <section class="container">
+      <!-- Swiper slider wrapper -->
+      <div class="testimonial mySwiper">
+        <!-- Swiper wrapper: holds all slides -->
+        <div class="testi-content swiper-wrapper">
+          <!-- Individual testimonial slide -->
+          <div class="slide swiper-slide">
+            <!-- User image -->
+            <img src="images/img1.jpg" alt="User Image" class="image" />
+
+            <!-- Testimonial text -->
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aperiam,
+              saepe provident dolorem a quaerat quo error facere nihil deleniti
+              eligendi ipsum adipisci, fugit, architecto amet asperiores
+              doloremque deserunt eum nemo.
+            </p>
+
+            <!-- Quote icon -->
+            <i class="bx bxs-quote-alt-left quote-icon"></i>
+
+            <!-- User information -->
+            <div class="details">
+              <span class="name">Marnie Lotter</span>
+              <span class="job">Web Developer</span>
+            </div>
+          </div>
+
+          <!-- Second testimonial slide -->
+          <div class="slide swiper-slide">
+            <img src="images/img2.jpg" alt="User Image" class="image" />
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aperiam,
+              saepe provident dolorem a quaerat quo error facere nihil deleniti
+              eligendi ipsum adipisci, fugit, architecto amet asperiores
+              doloremque deserunt eum nemo.
+            </p>
+            <i class="bx bxs-quote-alt-left quote-icon"></i>
+            <div class="details">
+              <span class="name">Marnie Lotter</span>
+              <span class="job">Web Developer</span>
+            </div>
+          </div>
+
+          <!-- Third testimonial slide -->
+          <div class="slide swiper-slide">
+            <img src="images/img3.jpg" alt="User Image" class="image" />
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aperiam,
+              saepe provident dolorem a quaerat quo error facere nihil deleniti
+              eligendi ipsum adipisci, fugit, architecto amet asperiores
+              doloremque deserunt eum nemo.
+            </p>
+            <i class="bx bxs-quote-alt-left quote-icon"></i>
+            <div class="details">
+              <span class="name">Marnie Lotter</span>
+              <span class="job">Web Developer</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Swiper navigation buttons -->
+        <div class="swiper-button-next nav-btn"></div>
+        <div class="swiper-button-prev nav-btn"></div>
+
+        <!-- Swiper pagination dots -->
+        <div class="swiper-pagination"></div>
+      </div>
+    </section>
+
+    <!-- Swiper JS library -->
+    <script src="js/swiper-bundle.min.js"></script>
+
+    <!-- Custom JavaScript for slider configuration -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
